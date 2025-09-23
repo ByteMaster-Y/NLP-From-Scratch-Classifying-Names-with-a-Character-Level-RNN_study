@@ -23,3 +23,4 @@ all_losses = train(rnn, train_set, n_epoch=10, learning_rate=0.15, n_batch_size=
 
 # Test random names
 test_random_samples(rnn, n_samples=10)
+```
